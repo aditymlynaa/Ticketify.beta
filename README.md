@@ -1,7 +1,7 @@
 # Flutter Ticket App
 
 Aplikasi mobile helpdesk/ticketing untuk Flutter, terhubung ke backend Laravel
-(`api-indihome-support`) menggunakan Laravel Sanctum.
+(`api_ticketify`) menggunakan Laravel Sanctum.
 
 ## Fitur
 
