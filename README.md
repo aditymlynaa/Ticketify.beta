@@ -9,7 +9,7 @@ Aplikasi mobile helpdesk/ticketing untuk Flutter, terhubung ke backend Laravel
 - Dashboard user/admin (statistik status tiket & rata-rata penanganan)
 - Daftar tiket dengan pencarian, filter status, dan badge pesan baru
 - Buat tiket baru (judul, prioritas, deskripsi)
-- Detail tiket + chat balasan; admin dapat mengubah status
+- Detail tiket + chat balasan admin dapat mengubah status
 - Notifikasi in-app
 
 ## Prasyarat
